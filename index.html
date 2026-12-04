@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mecánica Automotriz Claros Racing Team, taller en Cochabamba</title>
-  <meta name="description" content="Mecánica Automotriz Claros Racing Team, taller en Av. M.I.Belzu, C. Luis Castel Quiroga y, Cochabamba. Lunes a viernes de 08:00 a 12:00 y de 14:00 a 18:30. Teléfono 4233193.">
+  <title>Mecánica Automotriz Claros Racing Team, en Cochabamba</title>
+  <meta name="description" content="Claros Racing Team, taller en Av. M.I.Belzu y Luis Castel Quiroga. Lunes a viernes en dos turnos. Teléfono 4233193.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Claros Racing Team">
-  <meta property="og:description" content="Taller de reparación de automóviles en Av. M.I.Belzu, C. Luis Castel Quiroga y, Cochabamba. Lunes a viernes de 08:00 a 12:00 y de 14:00 a 18:30.">
+  <meta property="og:description" content="Taller en Av. M.I.Belzu y Luis Castel Quiroga. Dos turnos de lunes a viernes.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_BO">
   <meta property="og:image" content="https://ismadavidaa.github.io/mecanica-claros-racing-team/assets/fachada.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -23,42 +23,14 @@
     "description": "Taller de reparación de automóviles.",
     "telephone": "+5914233193",
     "image": "https://ismadavidaa.github.io/mecanica-claros-racing-team/assets/fachada.jpg",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. M.I.Belzu, C. Luis Castel Quiroga y",
-      "addressLocality": "Cochabamba",
-      "addressCountry": "BO"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -17.3869221,
-      "longitude": -66.1438206
-    },
+    "address": { "@type": "PostalAddress", "streetAddress": "Av. M.I.Belzu, C. Luis Castel Quiroga y", "addressLocality": "Cochabamba", "addressCountry": "BO" },
+    "geo": { "@type": "GeoCoordinates", "latitude": -17.3869221, "longitude": -66.1438206 },
     "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "08:00",
-        "closes": "12:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "14:00",
-        "closes": "18:30"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Saturday",
-        "opens": "08:00",
-        "closes": "12:00"
-      }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "12:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "14:00", "closes": "18:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.7",
-      "reviewCount": "21"
-    }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "21" }
   }
   </script>
 </head>
@@ -67,54 +39,55 @@
     <a class="brand" href="#inicio">Claros</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu">
-      <a href="#horario">Horario</a>
+      <a href="#hoja">Hoja</a>
+      <a href="#horario">Turnos</a>
       <a href="#donde">Dónde</a>
       <a class="btn" href="tel:+5914233193">Llamar</a>
     </nav>
   </header>
-
   <main>
     <section class="hero" id="inicio">
-      <img src="assets/fachada.jpg" width="1600" height="900" alt="Portón de Mecánica Automotriz Claros Racing Team, con el letrero y los autos adentro">
+      <img src="assets/fachada.jpg" width="1600" height="900" alt="Portón abierto de Claros Racing Team">
       <div class="hero-copy">
         <p class="role">Taller de reparación de automóviles</p>
         <h1>Claros Racing Team</h1>
-        <p class="score">4,7 sobre 21 reseñas.</p>
+        <p>4,7 sobre 21 reseñas. El portón abre en dos turnos: mañana y tarde, con cierre al mediodía.</p>
         <p class="status" data-status>Consultando el horario…</p>
         <a class="btn" href="tel:+5914233193">Llamar al 4233193</a>
-        <ol class="hours" id="horario">
-          <li data-days="1,2,3,4,5">
-            <span>Lunes a viernes</span>
-            <strong>08:00 – 12:00<br>14:00 – 18:30</strong>
-          </li>
-          <li data-day="6">
-            <span>Sábado</span>
-            <strong>08:00 – 12:00</strong>
-          </li>
-          <li data-day="0">
-            <span>Domingo</span>
-            <strong>Cerrado</strong>
-          </li>
-        </ol>
       </div>
     </section>
 
-    <section class="room">
-      <img src="assets/freno.jpg" width="1200" height="900" alt="Trabajo en un freno en Claros Racing Team">
-      <div class="quotes">
-        <blockquote>
-          <p>si busca mecánica profesional, este es el lugar adecuado.</p>
-          <p class="who">Orlando Perez</p>
-        </blockquote>
-        <blockquote>
-          <p>Excelencia en servicio y mantenimiento de vehículos.</p>
-          <p class="who">C. L.A.</p>
-        </blockquote>
-        <blockquote>
-          <p>Hacen un muy buen servicio de mecánica en modelos de volkswagen</p>
-          <p class="who">Jhovany Diaz</p>
-        </blockquote>
+    <section class="sheet" id="hoja">
+      <div class="sheet-top">
+        <h2>Hoja de trabajo</h2>
+        <p>Precios de muestra, para pedir un número por teléfono antes de dejar el auto.</p>
       </div>
+      <table>
+        <tbody>
+          <tr><td>Frenos, desde</td><td>Bs 180</td></tr>
+          <tr><td>Suspensión, desde</td><td>Bs 220</td></tr>
+          <tr><td>Afinado</td><td>Bs 150</td></tr>
+          <tr><td>Escáner</td><td>Bs 80</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="pit">
+      <img src="assets/freno.jpg" width="1200" height="900" alt="Trabajo en un freno en Claros Racing Team">
+      <div>
+        <blockquote><p>si busca mecánica profesional, este es el lugar adecuado.</p><p class="who">Orlando Perez</p></blockquote>
+        <blockquote><p>Excelencia en servicio y mantenimiento de vehículos.</p><p class="who">C. L.A.</p></blockquote>
+        <blockquote><p>Hacen un muy buen servicio de mecánica en modelos de volkswagen</p><p class="who">Jhovany Diaz</p></blockquote>
+      </div>
+    </section>
+
+    <section class="day" id="horario">
+      <h2>Los dos turnos</h2>
+      <ol class="hours">
+        <li data-days="1,2,3,4,5"><span>Lunes a viernes</span><strong>08:00 – 12:00<br>14:00 – 18:30</strong></li>
+        <li data-day="6"><span>Sábado</span><strong>08:00 – 12:00</strong></li>
+        <li data-day="0"><span>Domingo</span><strong>Cerrado</strong></li>
+      </ol>
     </section>
 
     <section class="where" id="donde">
@@ -127,12 +100,10 @@
       <iframe title="Mapa de Claros Racing Team" src="https://maps.google.com/maps?q=-17.3869221,-66.1438206&amp;z=17&amp;output=embed" loading="lazy"></iframe>
     </section>
   </main>
-
   <footer>
     <p>Mecánica Automotriz Claros Racing Team, Av. M.I.Belzu, C. Luis Castel Quiroga y, Cochabamba</p>
-    <p>Texto, horario y fotos de la ficha pública de Google.</p>
+    <p>Horario, teléfono, dirección, reseñas y fotos salen de la ficha de Google. La hoja de precios es una muestra.</p>
   </footer>
-
   <a class="call-float" href="tel:+5914233193">Llamar</a>
   <script src="script.js"></script>
 </body>
