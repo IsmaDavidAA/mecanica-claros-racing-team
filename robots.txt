@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ismadavidaa.github.io/mecanica-claros-racing-team/sitemap.xml
