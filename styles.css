@@ -20,6 +20,19 @@ img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--door); outline-offset: 3px; }
 
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden; white-space: nowrap; clip-path: inset(50%);
+}
+.skip {
+  position: absolute; left: 8px; top: -72px; z-index: 10;
+  padding: 12px 18px;
+  background: var(--door); color: #f4f7fb;
+  font-weight: 700; text-decoration: none;
+}
+.skip:focus { top: 8px; }
+
 .top {
   position: sticky; top: 0; z-index: 5;
   display: flex; align-items: center; justify-content: space-between;
@@ -78,7 +91,7 @@ h1 {
   color: var(--door);
 }
 .lede { margin: 8px 0; max-width: 36ch; }
-.status { margin: 0 0 18px; font-weight: 700; }
+.status { margin: 0 0 18px; font-weight: 700; min-height: 1.5em; }
 
 .work {
   display: grid;
